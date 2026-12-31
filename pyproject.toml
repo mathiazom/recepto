@@ -6,5 +6,5 @@ authors = [{ name = "Mathias Oterhals Myklebust", email = "mathias@oterbust.no" 
 readme = "README.md"
 requires-python = ">=3.11.5"
 dependencies = [
-    "recipe-scrapers==15.14.0",
+    "recipe-scrapers==15.15.1",
 ]
